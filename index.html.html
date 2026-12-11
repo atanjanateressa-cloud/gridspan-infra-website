@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gridspan Infra LLP | Corporate Brochure & Capabilities</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#040d1a',
+              900: '#07172e',
+              800: '#0d2547',
+              700: '#153663',
+            },
+            brand: {
+              cyan: '#38bdf8',
+              blue: '#0284c7',
+              light: '#e0f2fe',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Custom Architectural Grid & Subtle Textures */
+    .bg-blueprint {
+      background-color: #040d1a;
+      background-image: 
+        linear-gradient(to right, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.06) 1px, transparent 1px);
+      background-size: 44px 44px;
+    }
+
+    .bg-blueprint-light {
+      background-color: #f8fafc;
+      background-image: 
+        linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    /* Print optimization so user can export clean PDF for customers */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: white !important;
+        color: #0f172a !important;
+      }
+      section {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-brand-cyan selection:text-navy-950">
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-navy-950/95 backdrop-blur-md border-b border-slate-800/80 text-white no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3 flex items-center justify-between">
+      <!-- Brand Identity -->
+      <a href="#top" class="flex items-center gap-3 group">
+        <!-- Custom SVG recreating the 3D Isometric 'G' Logo from brochure -->
+        <svg class="w-10 h-10 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="gTop" x1="12" y1="8" x2="48" y2="24" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#38bdf8"/>
+              <stop offset="100%" stop-color="#f0f9ff"/>
+            </linearGradient>
+            <linearGradient id="gSide" x1="10" y1="18" x2="18" y2="54" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#7dd3fc"/>
+              <stop offset="100%" stop-color="#0284c7"/>
+            </linearGradient>
+            <linearGradient id="gBottom" x1="16" y1="54" x2="54" y2="38" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#0369a1"/>
+              <stop offset="100%" stop-color="#38bdf8"/>
+            </linearGradient>
+          </defs>
+          <!-- Top Arm -->
+          <polygon points="10,20 38,8 48,13 20,25" fill="url(#gTop)"/>
+          <!-- Left Spine -->
+          <polygon points="10,20 20,25 20,47 10,42" fill="url(#gSide)"/>
+          <!-- Bottom Arm & Hook -->
+          <polygon points="10,42 20,47 46,36 46,27 54,31 54,42 20,56 10,51" fill="url(#gBottom)"/>
+        </svg>
+        <div class="leading-tight">
+          <span class="font-display font-bold tracking-wider text-lg block text-white">GRIDSPAN</span>
+          <span class="font-display font-medium tracking-[0.26em] text-xs block text-brand-cyan">INFRA</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-brand-cyan transition-colors">About & Vision</a>
+        <a href="#services" class="hover:text-brand-cyan transition-colors">Core Services</a>
+        <a href="#mep" class="hover:text-brand-cyan transition-colors">MEP</a>
+        <a href="#peb" class="hover:text-brand-cyan transition-colors">PEB Works</a>
+        <a href="#facade" class="hover:text-brand-cyan transition-colors">Facade Works</a>
+        <a href="#eps" class="hover:text-brand-cyan transition-colors">EPS Walls</a>
+        <a href="#clients" class="hover:text-brand-cyan transition-colors">Sectors</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-2.5">
+        <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-brand-blue to-brand-cyan text-navy-950 font-bold text-xs sm:text-sm shadow-lg shadow-brand-cyan/20 hover:brightness-110 transition">
+          Let's Build
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. HERO COVER SECTION -->
+  <section id="top" class="relative bg-blueprint text-white overflow-hidden">
+    <!-- Ambient Radial Glow -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-cyan/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 left-10 w-80 h-80 bg-brand-blue/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Hero Typography -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-navy-800/90 border border-brand-cyan/30 text-brand-cyan text-xs font-semibold tracking-wider uppercase">
+            <span class="w-2 h-2 rounded-full bg-brand-cyan animate-pulse"></span>
+            Corporate Profile & Capabilities
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.08]">
+            BUILDING SPACES FOR A <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan via-sky-200 to-white">BETTER TOMORROW</span>
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Multi-disciplinary construction, Pre-Engineered Buildings (PEB), MEP consultancy, and project management delivered with engineering precision, safety, and speed.
+          </p>
+
+          <!-- Capability Pills -->
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-medium text-sky-200">Construction</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-medium text-sky-200">Engineering</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-medium text-sky-200">Project Management</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-medium text-sky-200">Interiors</span>
+            <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-medium text-sky-200">MEP Consultancy</span>
+          </div>
+
+          <!-- CTA Row -->
+          <div class="pt-4 flex flex-wrap items-center gap-4 no-print">
+            <a href="#contact" class="px-6 py-3.5 rounded-xl bg-brand-cyan text-navy-950 font-bold text-sm hover:bg-sky-300 transition shadow-lg shadow-brand-cyan/25 flex items-center gap-2">
+              Request Project Consultation
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </a>
+            <a href="#services" class="px-6 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white font-semibold text-sm transition">
+              Explore Solutions
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl overflow-hidden border border-slate-700/80 shadow-2xl bg-navy-900">
+            <img 
+              src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=80" 
+              onerror="this.src='https://placehold.co/800x600/0d2547/38bdf8?text=Gridspan+Industrial+Infrastructure'"
+              alt="Modern Industrial & Commercial Facility" 
+              class="w-full h-72 sm:h-80 object-cover opacity-90"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/30 to-transparent"></div>
+            
+            <!-- Overlay Brand Badge -->
+            <div class="relative p-6 -mt-16 z-10">
+              <div class="bg-navy-900/95 backdrop-blur-md border border-brand-cyan/30 rounded-xl p-5 shadow-xl">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-3">
+                  <div>
+                    <p class="text-xs uppercase tracking-widest text-brand-cyan font-semibold">Turnkey Execution</p>
+                    <p class="font-display font-bold text-white text-lg">End-to-End Delivery</p>
+                  </div>
+                  <div class="w-10 h-10 rounded-lg bg-brand-cyan/15 border border-brand-cyan/30 flex items-center justify-center text-brand-cyan">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                  </div>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-center">
+                  <div class="p-2 rounded-lg bg-navy-950/70">
+                    <p class="font-display font-bold text-brand-cyan text-base">100%</p>
+                    <p class="text-[11px] text-slate-400">Quality Focus</p>
+                  </div>
+                  <div class="p-2 rounded-lg bg-navy-950/70">
+                    <p class="font-display font-bold text-brand-cyan text-base">6+ Core</p>
+                    <p class="text-[11px] text-slate-400">Disciplines</p>
+                  </div>
+                  <div class="p-2 rounded-lg bg-navy-950/70">
+                    <p class="font-display font-bold text-brand-cyan text-base">On-Time</p>
+                    <p class="text-[11px] text-slate-400">Project Delivery</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT US + MISSION & VISION -->
+  <section id="about" class="py-16 sm:py-24 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- About Row -->
+      <div class="grid lg:grid-cols-12 gap-10 items-center mb-16">
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+            <img 
+              src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80" 
+              onerror="this.src='https://placehold.co/800x600/e2e8f0/0f172a?text=Engineering+%26+Construction'"
+              alt="Industrial Building Exterior" 
+              class="w-full h-80 object-cover"
+            />
+            <div class="absolute bottom-4 left-4 right-4 bg-navy-950/90 backdrop-blur-sm text-white p-4 rounded-xl border border-white/10">
+              <p class="text-xs font-semibold text-brand-cyan uppercase tracking-wider">Gridspan Infra LLP</p>
+              <p class="text-sm font-medium mt-0.5">Precision, Accountability & Timely Delivery</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-5">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-blue">Who We Are</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy-950">
+            Multi-Disciplinary Construction & Engineering Excellence
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+            We are a multi-disciplinary construction and engineering firm, driven by a team of experienced professionals delivering end-to-end solutions across <strong class="text-navy-900">civil construction, steel structures, MEP engineering, project management consultancy, and design services</strong>.
+          </p>
+          <p class="text-slate-600 text-base leading-relaxed">
+            With a focus on precision, accountability, and timely delivery, we create high-quality, functional, and sustainable spaces for industries, businesses, and communities.
+          </p>
+
+          <div class="grid sm:grid-cols-3 gap-4 pt-3">
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="w-8 h-8 rounded-lg bg-brand-blue/10 text-brand-blue flex items-center justify-center mb-2 font-bold">01</div>
+              <h3 class="font-bold text-navy-950 text-sm">Engineering Precision</h3>
+              <p class="text-xs text-slate-500 mt-1">Technically sound designs built to global standards.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="w-8 h-8 rounded-lg bg-brand-blue/10 text-brand-blue flex items-center justify-center mb-2 font-bold">02</div>
+              <h3 class="font-bold text-navy-950 text-sm">Single-Point Accountability</h3>
+              <p class="text-xs text-slate-500 mt-1">Seamless coordination from concept to handover.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+              <div class="w-8 h-8 rounded-lg bg-brand-blue/10 text-brand-blue flex items-center justify-center mb-2 font-bold">03</div>
+              <h3 class="font-bold text-navy-950 text-sm">Timely Completion</h3>
+              <p class="text-xs text-slate-500 mt-1">Optimal resource utilization & strict schedule control.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mission & Vision Cards -->
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Mission -->
+        <div class="rounded-2xl p-8 bg-gradient-to-br from-navy-950 to-navy-800 text-white shadow-xl border border-slate-800 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-brand-cyan/10 rounded-bl-full"></div>
+          <div class="w-12 h-12 rounded-xl bg-brand-cyan/15 border border-brand-cyan/30 flex items-center justify-center text-brand-cyan mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="font-display text-2xl font-bold tracking-wide text-brand-cyan mb-3">OUR MISSION</h3>
+          <p class="text-slate-200 leading-relaxed text-sm sm:text-base">
+            To provide reliable, efficient, and technically sound project management services in the construction industry, ensuring timely completion, optimal resource utilization, and the highest standards of safety and quality for our clients.
+          </p>
+        </div>
+
+        <!-- Vision -->
+        <div class="rounded-2xl p-8 bg-slate-900 text-white shadow-xl border border-slate-800 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-sky-400/10 rounded-bl-full"></div>
+          <div class="w-12 h-12 rounded-xl bg-sky-400/15 border border-sky-400/30 flex items-center justify-center text-sky-300 mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+          </div>
+          <h3 class="font-display text-2xl font-bold tracking-wide text-sky-300 mb-3">OUR VISION</h3>
+          <p class="text-slate-200 leading-relaxed text-sm sm:text-base">
+            To emerge as a trusted leader in project management consultancy by driving excellence in the construction industry through advanced methodologies, ethical practices, and uncompromising quality standards—delivering sustainable, high-performance infrastructure that creates enduring value for clients and the built environment.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3. OUR CORE SERVICES GRID -->
+  <section id="services" class="py-16 sm:py-24 bg-blueprint-light border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-blue">Comprehensive Capabilities</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy-950 mt-2">OUR SERVICES</h2>
+        <p class="text-slate-600 mt-3 text-base">
+          Integrated infrastructure solutions tailored to industrial, commercial, and institutional requirements.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Service 1 -->
+        <div class="group bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-blue/40 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-brand-cyan flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-navy-950 mb-2">Design, Engineering & Construction</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Turnkey civil construction, structural engineering, and architectural execution built for durability and operational efficiency.
+          </p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="group bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-blue/40 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-brand-cyan flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-navy-950 mb-2">Project Management Consultancy</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            End-to-end planning, cost control, vendor coordination, and schedule management ensuring zero bottlenecks.
+          </p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="group bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-blue/40 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-brand-cyan flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-navy-950 mb-2">Steel Structures, Facades & PEB's</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            High-precision Pre-Engineered Buildings, heavy structural steel fabrication, modern architectural facades, and cladding.
+          </p>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="group bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-blue/40 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-brand-cyan flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-navy-950 mb-2">Interior Design & Fitouts</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Functional corporate offices, commercial fitouts, and insulated EPS partition systems designed for productivity.
+          </p>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="group bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-blue/40 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-brand-cyan flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-navy-950 mb-2">Quality Control – Inspections & Testing</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Rigorous QA/QC protocols, structural integrity audits, material testing, and statutory safety compliance.
+          </p>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="group bg-white rounded-2xl p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-brand-blue/40 transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-brand-cyan flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="font-display text-xl font-bold text-navy-950 mb-2">MEP Consultancy & Engineering</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Integrated Mechanical, Electrical, Plumbing, and Fire Safety engineering for safe, energy-efficient buildings.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. DEEP DIVE: MEP SERVICES (Dark Architectural Theme matching Page 5) -->
+  <section id="mep" class="py-16 sm:py-24 bg-navy-950 text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Column: Visual & Intro -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-cyan">Building Systems Engineering</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold leading-tight">
+            MEP <span class="text-brand-cyan">SERVICES</span>
+          </h2>
+          <div class="w-16 h-1 bg-brand-cyan rounded-full"></div>
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+            Integrated MEP solutions that ensure safe, efficient, and future-ready buildings.
+          </p>
+
+          <div class="rounded-2xl overflow-hidden border border-slate-800 shadow-2xl relative">
+            <img 
+              src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80" 
+              onerror="this.src='https://placehold.co/800x500/0d2547/38bdf8?text=MEP+HVAC+%26+Fire+Systems'"
+              alt="Industrial HVAC Ductwork and MEP Systems" 
+              class="w-full h-64 object-cover"
+            />
+            <div class="bg-navy-900/95 p-4 border-t border-slate-800 flex items-center justify-between text-xs text-slate-300">
+              <span>Clash-Free BIM & Service Coordination</span>
+              <span class="text-brand-cyan font-semibold">ASHRAE / NBC Compliant</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: 6 MEP Pillars -->
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-4">
+          <!-- Item 1 -->
+          <div class="p-5 rounded-xl bg-navy-900/90 border border-slate-800 hover:border-brand-cyan/50 transition">
+            <div class="flex items-center gap-3 mb-2">
+              <div class="w-9 h-9 rounded-lg bg-brand-cyan/15 text-brand-cyan flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m-7.794-4.5l15.588-9m0 9l-15.588-9"/></svg>
+              </div>
+              <h3 class="font-bold text-white text-base">Mechanical & HVAC Systems</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-400">HVAC design, ventilation, and energy-optimized air-conditioning solutions.</p>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="p-5 rounded-xl bg-navy-900/90 border border-slate-800 hover:border-brand-cyan/50 transition">
+            <div class="flex items-center gap-3 mb-2">
+              <div class="w-9 h-9 rounded-lg bg-brand-cyan/15 text-brand-cyan flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              </div>
+              <h3 class="font-bold text-white text-base">Electrical Systems</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-400">HT/LT power distribution, smart lighting, earthing, and electrical installations.</p>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="p-5 rounded-xl bg-navy-900/90 border border-slate-800 hover:border-brand-cyan/50 transition">
+            <div class="flex items-center gap-3 mb-2">
+              <div class="w-9 h-9 rounded-lg bg-brand-cyan/15 text-brand-cyan flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/></svg>
+              </div>
+              <h3 class="font-bold text-white text-base">Plumbing & Drainage</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-400">Water supply networks, sanitary piping, rainwater harvesting, and drainage solutions.</p>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="p-5 rounded-xl bg-navy-900/90 border border-slate-800 hover:border-brand-cyan/50 transition">
+            <div class="flex items-center gap-3 mb-2">
+              <div class="w-9 h-9 rounded-lg bg-brand-cyan/15 text-brand-cyan flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/></svg>
+              </div>
+              <h3 class="font-bold text-white text-base">Fire Protection Systems</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-400">Hydrants, sprinklers, fire alarm engineering, and statutory fire-safety coordination.</p>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="p-5 rounded-xl bg-navy-900/90 border border-slate-800 hover:border-brand-cyan/50 transition">
+            <div class="flex items-center gap-3 mb-2">
+              <div class="w-9 h-9 rounded-lg bg-brand-cyan/15 text-brand-cyan flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+              </div>
+              <h3 class="font-bold text-white text-base">MEP Design & Coordination</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-400">Integrated multi-service layouts, clash resolution, and detailed shop drawings.</p>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="p-5 rounded-xl bg-navy-900/90 border border-slate-800 hover:border-brand-cyan/50 transition">
+            <div class="flex items-center gap-3 mb-2">
+              <div class="w-9 h-9 rounded-lg bg-brand-cyan/15 text-brand-cyan flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+              </div>
+              <h3 class="font-bold text-white text-base">BOQ & Project Support</h3>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-400">Accurate quantity take-off, tender estimation, value engineering, and site execution support.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SPECIALIZED DIVISION 1: PEB WORKS -->
+  <section id="peb" class="py-16 sm:py-24 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Banner Image + Process Ribbon -->
+      <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-lg mb-12 bg-navy-950">
+        <div class="relative h-64 sm:h-80">
+          <img 
+            src="https://images.unsplash.com/photo-1565610222536-ef125c59da2e?auto=format&fit=crop&w=1400&q=80" 
+            onerror="this.src='https://placehold.co/1200x400/07172e/38bdf8?text=Pre-Engineered+Steel+Building+Solutions'"
+            alt="Pre-Engineered Steel Structure" 
+            class="w-full h-full object-cover opacity-80"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/75 to-transparent flex items-center p-6 sm:p-12">
+            <div class="max-w-xl">
+              <span class="px-3 py-1 rounded-md bg-brand-cyan text-navy-950 text-xs font-extrabold uppercase tracking-wider">PEB Works</span>
+              <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-3">
+                PRE-ENGINEERED BUILDING SOLUTIONS
+              </h2>
+              <p class="text-slate-200 text-sm sm:text-base mt-2">
+                Engineered for performance—complete steel building solutions for industrial, commercial, and institutional developments.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Step Workflow Bar -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-800 bg-navy-900 text-white">
+          <div class="p-4 text-center">
+            <span class="text-xs text-brand-cyan font-bold block">PHASE 01</span>
+            <span class="font-display font-bold text-base">Design</span>
+          </div>
+          <div class="p-4 text-center">
+            <span class="text-xs text-brand-cyan font-bold block">PHASE 02</span>
+            <span class="font-display font-bold text-base">Supply</span>
+          </div>
+          <div class="p-4 text-center">
+            <span class="text-xs text-brand-cyan font-bold block">PHASE 03</span>
+            <span class="font-display font-bold text-base">Fabrication</span>
+          </div>
+          <div class="p-4 text-center">
+            <span class="text-xs text-brand-cyan font-bold block">PHASE 04</span>
+            <span class="font-display font-bold text-base">Erection</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Services & Key Benefits Grid -->
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 bg-slate-50 rounded-2xl p-7 border border-slate-200">
+          <h3 class="font-display text-xl font-bold text-navy-950 mb-5 flex items-center gap-2">
+            <span class="w-2.5 h-6 bg-brand-blue rounded-sm"></span>
+            OUR PEB SERVICES
+          </h3>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-slate-200/70">
+              <svg class="w-5 h-5 text-brand-blue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="text-sm font-medium text-slate-800">Structural design & detailing</span>
+            </div>
+            <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-slate-200/70">
+              <svg class="w-5 h-5 text-brand-blue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="text-sm font-medium text-slate-800">Steel fabrication & supply</span>
+            </div>
+            <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-slate-200/70">
+              <svg class="w-5 h-5 text-brand-blue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="text-sm font-medium text-slate-800">On-site erection & installation</span>
+            </div>
+            <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-slate-200/70">
+              <svg class="w-5 h-5 text-brand-blue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="text-sm font-medium text-slate-800">Roofing and wall cladding</span>
+            </div>
+            <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-slate-200/70">
+              <svg class="w-5 h-5 text-brand-blue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="text-sm font-medium text-slate-800">Gutters, downpipes & flashings</span>
+            </div>
+            <div class="flex items-start gap-3 bg-white p-3.5 rounded-xl border border-slate-200/70">
+              <svg class="w-5 h-5 text-brand-blue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="text-sm font-medium text-slate-800">Mezzanine & auxiliary structures</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-navy-950 text-white rounded-2xl p-7 shadow-xl">
+          <h3 class="font-display text-xl font-bold text-brand-cyan mb-5">KEY PEB BENEFITS</h3>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="p-4 rounded-xl bg-navy-900 border border-slate-800">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-brand-cyan text-navy-950 font-extrabold text-xs mb-2">1</span>
+              <h4 class="font-bold text-sm">Faster Project Delivery</h4>
+              <p class="text-xs text-slate-400 mt-1">Off-site fabrication cuts construction timelines dramatically.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-navy-900 border border-slate-800">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-brand-cyan text-navy-950 font-extrabold text-xs mb-2">2</span>
+              <h4 class="font-bold text-sm">Cost-Efficient Construction</h4>
+              <p class="text-xs text-slate-400 mt-1">Optimized steel weight reduces foundation & material costs.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-navy-900 border border-slate-800">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-brand-cyan text-navy-950 font-extrabold text-xs mb-2">3</span>
+              <h4 class="font-bold text-sm">Large Clear Spans</h4>
+              <p class="text-xs text-slate-400 mt-1">Column-free interiors ideal for factories & warehouses.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-navy-900 border border-slate-800">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-brand-cyan text-navy-950 font-extrabold text-xs mb-2">4</span>
+              <h4 class="font-bold text-sm">Durable & Low Maintenance</h4>
+              <p class="text-xs text-slate-400 mt-1">Weather-resistant coatings built for decades of service.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5B. SPECIALIZED DIVISION: FACADE WORKS -->
+  <section id="facade" class="py-16 sm:py-24 bg-navy-950 text-white border-b border-slate-800 relative overflow-hidden">
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-brand-cyan/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <!-- Header Row -->
+      <div class="grid lg:grid-cols-12 gap-10 items-center mb-12">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-brand-cyan/15 border border-brand-cyan/30 text-brand-cyan text-xs font-bold uppercase tracking-wider">
+            Facade Works • Architectural Building Envelopes
+          </div>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold leading-tight">
+            MODERN FACADE &amp; <span class="text-brand-cyan">CLADDING SOLUTIONS</span>
+          </h2>
+          <p class="text-slate-300 text-base leading-relaxed">
+            Precision-engineered exterior facades combining contemporary architectural aesthetics with weather protection, thermal performance, and structural durability for commercial, industrial, and institutional buildings.
+          </p>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span class="px-3 py-1.5 rounded-lg bg-navy-900 border border-slate-700 text-xs font-semibold text-sky-200">Structural Glazing</span>
+            <span class="px-3 py-1.5 rounded-lg bg-navy-900 border border-slate-700 text-xs font-semibold text-sky-200">ACP &amp; HPL Cladding</span>
+            <span class="px-3 py-1.5 rounded-lg bg-navy-900 border border-slate-700 text-xs font-semibold text-sky-200">Curtain Walls</span>
+            <span class="px-3 py-1.5 rounded-lg bg-navy-900 border border-slate-700 text-xs font-semibold text-sky-200">Louvers &amp; Canopies</span>
+          </div>
+        </div>
+
+        <!-- Custom Isometric Curtain Wall & Cladding Vector Illustration -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-navy-900 border border-slate-800 p-5 shadow-2xl">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Envelope Engineering</span>
+              <span class="px-2.5 py-0.5 rounded bg-brand-cyan/15 text-brand-cyan text-xs font-semibold">Wind &amp; Weather Rated</span>
+            </div>
+            <svg class="w-full h-52 rounded-xl bg-navy-950 border border-slate-800 p-3" viewBox="0 0 380 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Architectural Curtain Wall Grid -->
+              <rect x="28" y="20" width="200" height="170" rx="4" fill="#0d2547" stroke="#38bdf8" stroke-width="1.5"/>
+              <!-- Glass Reflective Panes -->
+              <rect x="38" y="30" width="54" height="44" fill="#38bdf8" fill-opacity="0.22" stroke="#7dd3fc" stroke-width="1"/>
+              <rect x="100" y="30" width="54" height="44" fill="#0284c7" fill-opacity="0.3" stroke="#7dd3fc" stroke-width="1"/>
+              <rect x="162" y="30" width="56" height="44" fill="#38bdf8" fill-opacity="0.18" stroke="#7dd3fc" stroke-width="1"/>
+
+              <rect x="38" y="82" width="54" height="46" fill="#0284c7" fill-opacity="0.32" stroke="#7dd3fc" stroke-width="1"/>
+              <rect x="100" y="82" width="54" height="46" fill="#38bdf8" fill-opacity="0.24" stroke="#7dd3fc" stroke-width="1"/>
+              <rect x="162" y="82" width="56" height="46" fill="#0284c7" fill-opacity="0.28" stroke="#7dd3fc" stroke-width="1"/>
+
+              <rect x="38" y="136" width="54" height="44" fill="#38bdf8" fill-opacity="0.18" stroke="#7dd3fc" stroke-width="1"/>
+              <rect x="100" y="136" width="54" height="44" fill="#0284c7" fill-opacity="0.25" stroke="#7dd3fc" stroke-width="1"/>
+              <rect x="162" y="136" width="56" height="44" fill="#38bdf8" fill-opacity="0.22" stroke="#7dd3fc" stroke-width="1"/>
+
+              <!-- ACP & Louver Fin Wing -->
+              <polygon points="228,28 345,52 345,182 228,190" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+              <line x1="245" y1="62" x2="330" y2="76" stroke="#38bdf8" stroke-width="2.5"/>
+              <line x1="245" y1="86" x2="330" y2="98" stroke="#38bdf8" stroke-width="2.5"/>
+              <line x1="245" y1="110" x2="330" y2="120" stroke="#38bdf8" stroke-width="2.5"/>
+              <line x1="245" y1="134" x2="330" y2="142" stroke="#38bdf8" stroke-width="2.5"/>
+              <line x1="245" y1="158" x2="330" y2="164" stroke="#38bdf8" stroke-width="2.5"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Services & Advantages Grid -->
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 bg-navy-900/90 rounded-2xl p-7 border border-slate-800">
+          <h3 class="font-display text-xl font-bold text-white mb-5 flex items-center gap-2">
+            <span class="w-2.5 h-6 bg-brand-cyan rounded-sm"></span>
+            OUR FACADE SERVICES
+          </h3>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="flex items-start gap-3 bg-navy-950/80 p-3.5 rounded-xl border border-slate-800">
+              <svg class="w-5 h-5 text-brand-cyan shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="text-sm font-medium text-slate-200">Structural glazing &amp; curtain wall systems</span>
+            </div>
+            <div class="flex items-start gap-3 bg-navy-950/80 p-3.5 rounded-xl border border-slate-800">
+              <svg class="w-5 h-5 text-brand-cyan shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="text-sm font-medium text-slate-200">ACP, HPL &amp; terracotta exterior cladding</span>
+            </div>
+            <div class="flex items-start gap-3 bg-navy-950/80 p-3.5 rounded-xl border border-slate-800">
+              <svg class="w-5 h-5 text-brand-cyan shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="text-sm font-medium text-slate-200">Architectural louvers, fins &amp; sunscreens</span>
+            </div>
+            <div class="flex items-start gap-3 bg-navy-950/80 p-3.5 rounded-xl border border-slate-800">
+              <svg class="w-5 h-5 text-brand-cyan shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="text-sm font-medium text-slate-200">Spider glazing, skylights &amp; entrance canopies</span>
+            </div>
+            <div class="flex items-start gap-3 bg-navy-950/80 p-3.5 rounded-xl border border-slate-800">
+              <svg class="w-5 h-5 text-brand-cyan shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="text-sm font-medium text-slate-200">Metal sheet &amp; standing-seam facade panels</span>
+            </div>
+            <div class="flex items-start gap-3 bg-navy-950/80 p-3.5 rounded-xl border border-slate-800">
+              <svg class="w-5 h-5 text-brand-cyan shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="text-sm font-medium text-slate-200">Facade engineering, shop drawings &amp; installation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-gradient-to-br from-navy-800 to-navy-900 rounded-2xl p-7 border border-brand-cyan/25 shadow-xl">
+          <h3 class="font-display text-xl font-bold text-brand-cyan mb-5">KEY FACADE BENEFITS</h3>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="p-4 rounded-xl bg-navy-950/80 border border-slate-800">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-brand-cyan text-navy-950 font-extrabold text-xs mb-2">1</span>
+              <h4 class="font-bold text-sm text-white">Modern Aesthetics</h4>
+              <p class="text-xs text-slate-400 mt-1">Elevates corporate identity &amp; architectural appeal.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-navy-950/80 border border-slate-800">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-brand-cyan text-navy-950 font-extrabold text-xs mb-2">2</span>
+              <h4 class="font-bold text-sm text-white">Weather &amp; UV Shield</h4>
+              <p class="text-xs text-slate-400 mt-1">Engineered against heavy monsoon rain, wind &amp; heat.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-navy-950/80 border border-slate-800">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-brand-cyan text-navy-950 font-extrabold text-xs mb-2">3</span>
+              <h4 class="font-bold text-sm text-white">Thermal &amp; Daylighting</h4>
+              <p class="text-xs text-slate-400 mt-1">Reduces solar heat gain while maximizing natural light.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-navy-950/80 border border-slate-800">
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-brand-cyan text-navy-950 font-extrabold text-xs mb-2">4</span>
+              <h4 class="font-bold text-sm text-white">Long-Term Durability</h4>
+              <p class="text-xs text-slate-400 mt-1">Corrosion-resistant aluminum &amp; coated steel systems.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. SPECIALIZED DIVISION 2: EPS WALL WORKS -->
+  <section id="eps" class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Left Info -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-brand-blue/10 text-brand-blue text-xs font-bold uppercase tracking-wider">
+            EPS Wall Works • Insulated Wall & Partition Systems
+          </div>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy-950">
+            SMART INTERIOR & BUILDING ENVELOPE SOLUTIONS
+          </h2>
+          <p class="text-slate-600 text-base leading-relaxed">
+            Supply and installation of <strong class="text-navy-950">EPS insulated wall panels</strong> for high-efficiency partitions, infill walls, and modern building envelopes—engineered to be lightweight, thermally efficient, and fast to install.
+          </p>
+
+          <!-- Services Checklist -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+            <h3 class="font-display font-bold text-navy-950 text-lg mb-4">OUR EPS WALL SERVICES</h3>
+            <div class="grid sm:grid-cols-2 gap-3 text-sm">
+              <div class="flex items-center gap-2.5 text-slate-700">
+                <span class="w-2 h-2 rounded-full bg-brand-blue"></span>
+                Supply and installation of EPS panels
+              </div>
+              <div class="flex items-center gap-2.5 text-slate-700">
+                <span class="w-2 h-2 rounded-full bg-brand-blue"></span>
+                Infill walls for PEB and RCC structures
+              </div>
+              <div class="flex items-center gap-2.5 text-slate-700">
+                <span class="w-2 h-2 rounded-full bg-brand-blue"></span>
+                Interior partitions & room divisions
+              </div>
+              <div class="flex items-center gap-2.5 text-slate-700">
+                <span class="w-2 h-2 rounded-full bg-brand-blue"></span>
+                Office, industrial & commercial interiors
+              </div>
+              <div class="flex items-center gap-2.5 text-slate-700">
+                <span class="w-2 h-2 rounded-full bg-brand-blue"></span>
+                Clean rooms and controlled spaces
+              </div>
+              <div class="flex items-center gap-2.5 text-slate-700">
+                <span class="w-2 h-2 rounded-full bg-brand-blue"></span>
+                Customised wall panel solutions
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 Key Advantages -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="bg-white p-4 rounded-xl border border-slate-200 text-center shadow-sm">
+              <span class="text-xs font-extrabold text-brand-blue block mb-1">01</span>
+              <p class="font-bold text-navy-950 text-xs sm:text-sm">Thermal Insulation</p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-slate-200 text-center shadow-sm">
+              <span class="text-xs font-extrabold text-brand-blue block mb-1">02</span>
+              <p class="font-bold text-navy-950 text-xs sm:text-sm">Acoustic Comfort</p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-slate-200 text-center shadow-sm">
+              <span class="text-xs font-extrabold text-brand-blue block mb-1">03</span>
+              <p class="font-bold text-navy-950 text-xs sm:text-sm">Lightweight & Quick Install</p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-slate-200 text-center shadow-sm">
+              <span class="text-xs font-extrabold text-brand-blue block mb-1">04</span>
+              <p class="font-bold text-navy-950 text-xs sm:text-sm">Energy Efficient</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Technical Cross-Section Diagram Card (Recreating Page 7 SVG diagram) -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-lg">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Technical Cross-Section</span>
+              <span class="px-2.5 py-1 rounded bg-sky-50 text-brand-blue text-xs font-semibold">High R-Value Core</span>
+            </div>
+
+            <!-- Custom Architectural Cross-Section SVG of EPS Panel -->
+            <svg class="w-full h-64 rounded-xl bg-slate-50 border border-slate-200/80 p-4" viewBox="0 0 360 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Top & Bottom Steel Channels -->
+              <rect x="65" y="20" width="230" height="14" rx="2" fill="#334155"/>
+              <rect x="65" y="206" width="230" height="14" rx="2" fill="#334155"/>
+              
+              <!-- Left Facing Board -->
+              <rect x="85" y="34" width="32" height="172" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.5"/>
+              <!-- Right Facing Board -->
+              <rect x="243" y="34" width="32" height="172" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.5"/>
+              
+              <!-- EPS Insulation Core -->
+              <rect x="117" y="34" width="126" height="172" fill="#f8fafc" stroke="#38bdf8" stroke-width="1.5"/>
+              
+              <!-- EPS Bead Pattern -->
+              <g fill="#bae6fd" opacity="0.85">
+                <circle cx="135" cy="52" r="6"/><circle cx="155" cy="52" r="6"/><circle cx="175" cy="52" r="6"/><circle cx="195" cy="52" r="6"/><circle cx="215" cy="52" r="6"/><circle cx="230" cy="52" r="5"/>
+                <circle cx="145" cy="70" r="6"/><circle cx="165" cy="70" r="6"/><circle cx="185" cy="70" r="6"/><circle cx="205" cy="70" r="6"/><circle cx="225" cy="70" r="6"/>
+                <circle cx="135" cy="88" r="6"/><circle cx="155" cy="88" r="6"/><circle cx="175" cy="88" r="6"/><circle cx="195" cy="88" r="6"/><circle cx="215" cy="88" r="6"/><circle cx="230" cy="88" r="5"/>
+                <circle cx="145" cy="106" r="6"/><circle cx="165" cy="106" r="6"/><circle cx="185" cy="106" r="6"/><circle cx="205" cy="106" r="6"/><circle cx="225" cy="106" r="6"/>
+                <circle cx="135" cy="124" r="6"/><circle cx="155" cy="124" r="6"/><circle cx="175" cy="124" r="6"/><circle cx="195" cy="124" r="6"/><circle cx="215" cy="124" r="6"/><circle cx="230" cy="124" r="5"/>
+                <circle cx="145" cy="142" r="6"/><circle cx="165" cy="142" r="6"/><circle cx="185" cy="142" r="6"/><circle cx="205" cy="142" r="6"/><circle cx="225" cy="142" r="6"/>
+                <circle cx="135" cy="160" r="6"/><circle cx="155" cy="160" r="6"/><circle cx="175" cy="160" r="6"/><circle cx="195" cy="160" r="6"/><circle cx="215" cy="160" r="6"/><circle cx="230" cy="160" r="5"/>
+                <circle cx="145" cy="178" r="6"/><circle cx="165" cy="178" r="6"/><circle cx="185" cy="178" r="6"/><circle cx="205" cy="178" r="6"/><circle cx="225" cy="178" r="6"/>
+                <circle cx="135" cy="194" r="5"/><circle cx="155" cy="194" r="5"/><circle cx="175" cy="194" r="5"/><circle cx="195" cy="194" r="5"/><circle cx="215" cy="194" r="5"/>
+              </g>
+
+              <!-- Callout Labels -->
+              <text x="18" y="115" fill="#475569" font-size="10" font-weight="700" font-family="Inter, sans-serif">FIBER</text>
+              <text x="18" y="128" fill="#475569" font-size="10" font-weight="700" font-family="Inter, sans-serif">BOARD</text>
+              <line x1="60" y1="120" x2="85" y2="120" stroke="#0284c7" stroke-width="1.5"/>
+
+              <text x="288" y="115" fill="#475569" font-size="10" font-weight="700" font-family="Inter, sans-serif">STEEL</text>
+              <text x="288" y="128" fill="#475569" font-size="10" font-weight="700" font-family="Inter, sans-serif">TRACK</text>
+              <line x1="275" y1="27" x2="295" y2="27" stroke="#0284c7" stroke-width="1.5"/>
+            </svg>
+
+            <div class="mt-5 p-4 rounded-xl bg-sky-50/80 border-2 border-brand-blue/30">
+              <p class="font-display font-bold text-navy-950 text-base">EPS INSULATION CORE</p>
+              <p class="text-sm text-slate-600 mt-0.5">Superior Thermal + Acoustic Performance with Reduced Structural Dead Load</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. SECTORS & CLIENTS WE SERVE -->
+  <section id="clients" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-blue">Industries Served</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-navy-950 mt-2">OUR CLIENTS & SECTORS</h2>
+        <p class="text-slate-600 mt-3 text-base">
+          Trusted by forward-thinking businesses across diverse industries.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+        <!-- Sector 1 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-blue hover:bg-sky-50/40 transition text-center group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-white border border-slate-200 flex items-center justify-center text-navy-900 group-hover:text-brand-blue mb-3 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V9l-7 4V9l-7 4v8h14zM5 21V5h3v4"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-navy-950 text-sm">Industrial</h3>
+        </div>
+
+        <!-- Sector 2 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-blue hover:bg-sky-50/40 transition text-center group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-white border border-slate-200 flex items-center justify-center text-navy-900 group-hover:text-brand-blue mb-3 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-navy-950 text-sm">Commercial</h3>
+        </div>
+
+        <!-- Sector 3 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-blue hover:bg-sky-50/40 transition text-center group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-white border border-slate-200 flex items-center justify-center text-navy-900 group-hover:text-brand-blue mb-3 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10l9-6 9 6v10a1 1 0 01-1 1H4a1 1 0 01-1-1V10zm6 11v-6h6v6"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-navy-950 text-sm">Warehousing & Logistics</h3>
+        </div>
+
+        <!-- Sector 4 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-blue hover:bg-sky-50/40 transition text-center group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-white border border-slate-200 flex items-center justify-center text-navy-900 group-hover:text-brand-blue mb-3 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-navy-950 text-sm">Institutional</h3>
+        </div>
+
+        <!-- Sector 5 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-blue hover:bg-sky-50/40 transition text-center group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-white border border-slate-200 flex items-center justify-center text-navy-900 group-hover:text-brand-blue mb-3 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-navy-950 text-sm">Retail</h3>
+        </div>
+
+        <!-- Sector 6 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-brand-blue hover:bg-sky-50/40 transition text-center group">
+          <div class="w-12 h-12 mx-auto rounded-xl bg-white border border-slate-200 flex items-center justify-center text-navy-900 group-hover:text-brand-blue mb-3 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/></svg>
+          </div>
+          <h3 class="font-display font-bold text-navy-950 text-sm">Hospitality</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CONTACT & BUSINESS INQUIRY FOOTER -->
+  <footer id="contact" class="bg-blueprint text-white pt-16 sm:pt-20 pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid lg:grid-cols-12 gap-12 pb-14 border-b border-slate-800">
+        
+        <!-- Left Contact Details -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="flex items-center gap-3">
+            <svg class="w-11 h-11 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="10,20 38,8 48,13 20,25" fill="#7dd3fc"/>
+              <polygon points="10,20 20,25 20,47 10,42" fill="#38bdf8"/>
+              <polygon points="10,42 20,47 46,36 46,27 54,31 54,42 20,56 10,51" fill="#0284c7"/>
+            </svg>
+            <div>
+              <span class="font-display font-bold tracking-wider text-2xl block text-white">GRIDSPAN</span>
+              <span class="font-display font-medium tracking-[0.28em] text-xs block text-brand-cyan">INFRA LLP</span>
+            </div>
+          </div>
+
+          <h2 class="font-display text-3xl sm:text-4xl font-bold">
+            LET'S BUILD <span class="text-brand-cyan">TOGETHER</span>
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base max-w-md">
+            Ready to discuss your upcoming industrial, commercial, PEB, or MEP project? Reach out to our engineering and consultancy team today.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <!-- Address -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-navy-800 border border-slate-700 flex items-center justify-center text-brand-cyan shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Visit Us At</p>
+                <p class="text-sm sm:text-base font-medium text-white mt-0.5">
+                  Gridspan Infra LLP<br>
+                  Door No: 2/1149/I 100, Hilite Business Park,<br>
+                  Olavanna, Kozhikode, Kerala
+                </p>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-navy-800 border border-slate-700 flex items-center justify-center text-brand-cyan shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Call Us At</p>
+                <div class="flex flex-wrap gap-x-4 gap-y-1 mt-0.5 text-sm sm:text-base font-semibold">
+                  <a href="tel:+919744744600" class="text-white hover:text-brand-cyan transition">+91 97447 44600</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Email & Web -->
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-navy-800 border border-slate-700 flex items-center justify-center text-brand-cyan shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Email & Web</p>
+                <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-0.5 text-sm sm:text-base font-medium">
+                  <a href="mailto:info@gridspaninfra.com" class="text-brand-cyan hover:underline">info@gridspaninfra.com</a>
+                  <span class="text-slate-600">•</span>
+                  <a href="https://gridspaninfra.com" target="_blank" rel="noopener noreferrer" class="text-white hover:text-brand-cyan transition">gridspaninfra.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Project Inquiry Form (for customers viewing the shared link) -->
+        <div class="lg:col-span-6 no-print">
+          <div class="bg-navy-900/95 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl">
+            <h3 class="font-display text-xl font-bold text-white mb-1">Start a Project Inquiry</h3>
+            <p class="text-xs text-slate-400 mb-6">Share your project requirements and our team will respond promptly.</p>
+
+            <form id="inquiryForm" class="space-y-4" onsubmit="handleInquirySubmit(event)">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Your Name *</label>
+                  <input type="text" id="clientName" required placeholder="Full Name" class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-cyan" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Company / Organization</label>
+                  <input type="text" id="clientCompany" placeholder="Company Name" class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-cyan" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Phone / WhatsApp *</label>
+                  <input type="tel" id="clientPhone" required placeholder="+91 98XXX XXXXX" class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-cyan" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Service Required</label>
+                  <select id="clientService" class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-cyan">
+                    <option value="PEB & Steel Structures">PEB & Steel Structures</option>
+                    <option value="Facade Works & Cladding">Facade Works & Cladding</option>
+                    <option value="MEP Consultancy & Engineering">MEP Consultancy & Engineering</option>
+                    <option value="Design, Engineering & Construction">Design, Engineering & Construction</option>
+                    <option value="Project Management Consultancy">Project Management Consultancy</option>
+                    <option value="EPS Insulated Wall Systems">EPS Insulated Wall Systems</option>
+                    <option value="Interior Design & Fitouts">Interior Design & Fitouts</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1.5">Project Brief / Location</label>
+                <textarea id="clientMessage" rows="3" placeholder="Tell us about your project scope, location, or estimated timeline..." class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-brand-cyan"></textarea>
+              </div>
+
+              <div class="flex flex-wrap gap-3 pt-1">
+                <button type="submit" class="flex-1 py-3 px-5 rounded-xl bg-gradient-to-r from-brand-blue to-brand-cyan text-navy-950 font-bold text-sm hover:brightness-110 transition shadow-lg shadow-brand-cyan/20">
+                  Send via Email
+                </button>
+                <button type="button" onclick="sendWhatsApp()" class="py-3 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+                  <span>WhatsApp Us</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- Inline Confirmation Box (No alert()) -->
+            <div id="formFeedback" class="hidden mt-4 p-4 rounded-xl bg-brand-cyan/15 border border-brand-cyan/40 text-sky-200 text-xs leading-relaxed"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright & Share Utility -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>© 2026 Gridspan Infra LLP. All Rights Reserved.</p>
+        <div class="flex items-center gap-4 no-print">
+          <button onclick="copyContactDetails()" class="text-slate-300 hover:text-brand-cyan transition font-medium flex items-center gap-1.5">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+            <span id="copyBtnText">Copy Contact Card</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts for Customer Inquiry & Sharing -->
+  <script>
+    function handleInquirySubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const company = document.getElementById('clientCompany').value.trim();
+      const phone = document.getElementById('clientPhone').value.trim();
+      const service = document.getElementById('clientService').value;
+      const msg = document.getElementById('clientMessage').value.trim();
+
+      const subject = encodeURIComponent(`Project Inquiry: ${service} - ${company || name}`);
+      const body = encodeURIComponent(
+        `Hello Gridspan Infra Team,\n\n` +
+        `Name: ${name}\n` +
+        `Company: ${company || 'N/A'}\n` +
+        `Phone: ${phone}\n` +
+        `Service Interested In: ${service}\n\n` +
+        `Project Details:\n${msg || 'Please contact me to discuss our project.'}`
+      );
+
+      const feedback = document.getElementById('formFeedback');
+      feedback.textContent = `Opening your email client to send your ${service} inquiry to info@gridspaninfra.com...`;
+      feedback.classList.remove('hidden');
+
+      window.location.href = `mailto:info@gridspaninfra.com?subject=${subject}&body=${body}`;
+    }
+
+    function sendWhatsApp() {
+      const name = document.getElementById('clientName').value.trim() || 'Prospective Client';
+      const service = document.getElementById('clientService').value;
+      const msg = document.getElementById('clientMessage').value.trim();
+      const text = encodeURIComponent(
+        `Hello Gridspan Infra, I am ${name}. I would like to inquire about *${service}*. ${msg ? 'Details: ' + msg : ''}`
+      );
+      window.open(`https://wa.me/919744744600?text=${text}`, '_blank');
+    }
+
+    function copyContactDetails() {
+      const text = `Gridspan Infra LLP\nDoor No: 2/1149/I 100, Hilite Business Park, Olavanna, Kozhikode\nPhone: +91 97447 44600\nEmail: info@gridspaninfra.com\nWeb: gridspaninfra.com`;
+      const tempInput = document.createElement('textarea');
+      tempInput.value = text;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const label = document.getElementById('copyBtnText');
+      label.textContent = 'Copied to Clipboard!';
+      setTimeout(() => {
+        label.textContent = 'Copy Contact Card';
+      }, 2500);
+    }
+  </script>
+</body>
+</html>
